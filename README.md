@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Raj Rishi Samanta — Final-year B.Tech CSE student at VIT Vellore.<br><br>💻 I build scalable backend systems, ML pipelines, and CI/CD workflows using Python, Flask, Docker, Kubernetes, and AWS.<br><br>🔧 Skilled in DevOps (Jenkins, GitHub Actions, SonarQube, Trivy), ML (scikit-learn, NLP,OpenCV), and cloud deployments.<br><br>🎓 Oracle Certified in Cloud Infrastructure & Data Science.<br><br>📫 Let's connect: rajrishisamanta2@gmail.com 
+👋 Hi, I'm Raj Rishi Samanta — Final-year B.Tech CSE student at VIT Vellore.<br><br>💻 I build scalable backend systems, ML pipelines, and CI/CD workflows using Python, java , Flask, Docker, Kubernetes, and AWS.<br><br>🔧 Skilled in DevOps (Jenkins, GitHub Actions, SonarQube, Trivy), ML (scikit-learn, NLP,OpenCV), and cloud deployments.<br><br>🎓 Oracle Certified in Cloud Infrastructure & Data Science.<br><br>📫 Let's connect: rajrishisamanta2@gmail.com 
 
 
 ## 🌐 Socials:
